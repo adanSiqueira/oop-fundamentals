@@ -1,0 +1,4 @@
+ATTRIBUTES AND Methods
+- Static
+- Protected
+- Private

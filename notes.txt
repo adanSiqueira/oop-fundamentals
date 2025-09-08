@@ -1,0 +1,68 @@
+• Accessing and Modifying Data:
+- 1. The traditional way: make the data private and use getters and setters.
+- 2. The Pythonic way: use properties to manage access to attributes. 
+
+• Protected and Private Attributes:
+    - Protected attributes: prefixed with a single underscore (_attribute).
+        - Convention indicating that the attribute is intended for internal use.
+    - Private attributes: prefixed with a double underscore (__attribute).
+        - Name mangling: the interpreter changes the name of the attribute to include the class name.
+        - This makes it harder to accidentally access or modify the attribute from outside the class.
+
+
+• Protected and Private Methods:
+    - Protected methods: prefixed with a single underscore (_method()).
+        - Convention indicating that the method is intended for internal use.
+    - Private methods: prefixed with a double underscore (__method()).
+        - Name mangling: the interpreter changes the name of the method to include the class name.
+        - This makes it harder to accidentally access or modify the method from outside the class.
+
+• Decorators:
+    - Getter:
+    @property
+
+    - Setter:
+    @attribute_name.setter
+
+    - Deleter:
+    @attribute_name.deleter
+
+    - Class Method:
+    @classmethod
+
+    - Static Method:
+    @staticmethod
+
+• Static Attributes:
+- Attributes that belong to the class rather than any instance.
+- Defined directly within the class body.
+
+• Static Methods:
+- Methods that belongs to the class rather than any instance.
+- Defined using the @staticmethod decorator.
+
+• Encapsulation:
+- The practice of restricting access to certain components of an object.
+
+• Abstraction:
+- The concept of hiding the complex implementation details and showing only the necessary parts of an object.
+
+• Inheritance:
+- The mechanism by which a new class can inherit attributes and methods from an existing class.
+- Promotes code reusability and establishes a hierarchical relationship between classes.
+
+• Polymorphism:
+- The ability of different classes to be treated as instances of the same class through a common interface
+- Allows methods to be used on different types of objects, leading to more flexible and reusable code.
+
+• Inheritance
+- Allows a new class (called a subclass or derived class) to inherit attributes and methods from an existing class
+(called a superclass or base class).
+- Promotes code reusability and establishes a hierarchical relationship between classes.
+
+
+
+
+
+
+
