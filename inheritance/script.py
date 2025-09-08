@@ -27,3 +27,16 @@ class Bike(Vehicle):
     
     def do_wheelie(self):
         print(f"The {self.brand} {self.model} is doing a wheelie!")
+
+car = Car("Toyota", "Camry", 2020, 4)
+bike = Bike("Yamaha", "YZF-R3", 2021, "Sport")
+
+# car.start()
+# car.open_trunk()
+# bike.start()
+# bike.do_wheelie()
+
+print(car.__dict__) ##all attributes of the object car
+print(bike.__dict__) ##all attributes of the object bike
+
+# Inheritance allows a new class (called a subclass or derived class) to inherit attributes and methods from an existing class (called a superclass or base class).
